@@ -15,10 +15,45 @@ export interface VendorGroup {
 
 export const VENDOR_GROUPS: VendorGroup[] = [
   {
+    id: 'openai',
+    vendor: 'OpenAI',
+    accent: '#10A37F',
+    sites: [
+      {
+        id: 'gpt62sol',
+        model: 'GPT-6.2 Sol',
+        channel: 'gpt',
+        url: 'https://gpt62sol.team-dogs.xswt.fyi',
+        date: '2026-12-04',
+      },
+      {
+        id: 'gpt62astra',
+        model: 'GPT-6.2 Astra',
+        channel: 'gpt',
+        url: 'https://gpt62astra.team-dogs.xswt.fyi',
+        date: '2026-12-04',
+      },
+    ],
+  },
+  {
     id: 'google',
     vendor: 'Google',
     accent: '#4285F4',
     sites: [
+      {
+        id: 'gmn4h',
+        model: 'Gemini 4 Hydrogen',
+        channel: 'gmn',
+        url: 'https://gmn4h.team-dogs.xswt.fyi',
+        date: '2026-12-04',
+      },
+      {
+        id: 'gmn4ne',
+        model: 'Gemini 4 Neon',
+        channel: 'gmn',
+        url: 'https://gmn4ne.team-dogs.xswt.fyi',
+        date: '2026-12-04',
+      },
       {
         id: 'gmn4c',
         model: 'Gemini 4 Carbon',
