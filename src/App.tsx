@@ -27,7 +27,6 @@ export default function App() {
     '--muted': theme.muted,
     '--line': theme.line,
     '--accent': theme.accent,
-    '--flare': theme.flare,
     '--on-accent': theme.onAccent,
     colorScheme: theme.mode,
   } as CSSProperties;
@@ -35,7 +34,7 @@ export default function App() {
   return (
     <div className="site" style={colors} data-theme={theme.id}>
       <header className="topbar shell">
-        <a className="brand" href="./"><span aria-hidden="true">TD</span> TEAM DOGS</a>
+        <a className="brand" href="./">作品索引</a>
         <div className="tools">
           <label className="control">
             <Palette size={16} aria-hidden="true" />
@@ -61,19 +60,13 @@ export default function App() {
       </header>
       <main className="shell">
         <section className="hero" aria-labelledby="page-title">
-          <div className="hero-art" aria-hidden="true">
-            <div className="orbit" />
-            <div className="slashes"><i /><i /><i /></div>
-          </div>
-          <div className="hero-copy">
-            <h1 id="page-title">TEAM <em>DOGS</em></h1>
-            <p>同一个任务，不同模型的电竞官网作品。</p>
-          </div>
+          <h1 id="page-title">Team Dogs</h1>
+          <p>同一份任务，不同模型交出的电竞官网。</p>
         </section>
 
         <section className="directory" aria-labelledby="directory-title">
           <div className="directory-head">
-            <h2 id="directory-title">作品索引</h2>
+            <h2 id="directory-title">站点目录</h2>
             <label className="search">
               <Search size={17} aria-hidden="true" />
               <input type="search" aria-label="搜索作品" placeholder="搜索模型、渠道或域名" value={query}
