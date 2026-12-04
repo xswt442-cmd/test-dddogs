@@ -1,26 +1,26 @@
-export const defaultTheme = 'paper';
+export const defaultTheme = 'obsidian';
 export const themeKey = 'team-dogs-theme';
 
 export const themes = [
   {
-    id: 'paper', name: '纸白', mode: 'light',
-    background: '#f8f9fa', panel: '#ffffff', text: '#191c22', muted: '#5d6570',
-    line: '#dde1e6', accent: '#3d5273', onAccent: '#ffffff', cappulune: false,
+    id: 'obsidian', name: 'Obsidian', mode: 'dark',
+    background: '#090A0D', panel: '#111318', text: '#F3F4F6', muted: '#8E95A5',
+    line: 'rgba(255, 255, 255, 0.10)', accent: '#D9FF00', onAccent: '#090A0D', cappulune: false,
   },
   {
-    id: 'acid', name: '酸核绿', mode: 'dark',
-    background: '#0b0a10', panel: '#14121c', text: '#f5f1fb', muted: '#b5adc2',
-    line: '#30283f', accent: '#dfff30', onAccent: '#0b0a10', cappulune: false,
+    id: 'graphite', name: 'Graphite', mode: 'dark',
+    background: '#0C0E12', panel: '#14171F', text: '#ECEFF4', muted: '#94A0B4',
+    line: 'rgba(255, 255, 255, 0.11)', accent: '#38BDF8', onAccent: '#081018', cappulune: false,
   },
   {
-    id: 'riot', name: '暴走粉', mode: 'dark',
-    background: '#110a12', panel: '#1e111e', text: '#fff2f8', muted: '#d0afc6',
-    line: '#43283c', accent: '#ff70be', onAccent: '#110a12', cappulune: false,
+    id: 'crimson', name: 'Crimson', mode: 'dark',
+    background: '#0C090B', panel: '#151014', text: '#F5F0F2', muted: '#A3949A',
+    line: 'rgba(255, 255, 255, 0.10)', accent: '#FF4655', onAccent: '#FFFFFF', cappulune: false,
   },
   {
-    id: 'arc', name: '电弧蓝', mode: 'dark',
-    background: '#07121a', panel: '#0e1d29', text: '#eef7ff', muted: '#a5bacb',
-    line: '#243d50', accent: '#71e4ff', onAccent: '#07121a', cappulune: false,
+    id: 'paper', name: 'Paper', mode: 'light',
+    background: '#F6F7F9', panel: '#FFFFFF', text: '#17191E', muted: '#606774',
+    line: 'rgba(15, 23, 42, 0.10)', accent: '#2563EB', onAccent: '#FFFFFF', cappulune: false,
   },
   {
     id: 'foam', name: 'Foam', mode: 'light',
